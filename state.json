@@ -1,0 +1,72 @@
+{
+  "version": 9,
+  "files": {
+    "main.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "config_handler.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "data_fetcher.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "report_compiler.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "email_sender.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "web_scraper.py": {
+      "name": "web_scraper.py",
+      "module": "core",
+      "dependencies": [
+        "requests",
+        "beautifulsoup4"
+      ],
+      "status": "skipped",
+      "failures": 1
+    },
+    "report_formatter.py": {
+      "name": "report_formatter.py",
+      "module": "utils",
+      "dependencies": [],
+      "status": "skipped",
+      "failures": 1
+    },
+    "reporting_scheduler.py": {
+      "name": "reporting_scheduler.py",
+      "module": "utils",
+      "status": "skipped",
+      "dependencies": [
+        "schedule",
+        "time"
+      ],
+      "failures": 1
+    },
+    "data_analyzer.py": {
+      "name": "data_analyzer.py",
+      "module": "core",
+      "status": "skipped",
+      "dependencies": [
+        "pandas"
+      ],
+      "failures": 1
+    }
+  },
+  "last_updated": "2026-04-07T15:20:58.294304"
+}
